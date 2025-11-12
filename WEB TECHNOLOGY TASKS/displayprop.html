@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+div{
+    height: 200px;
+    width: 200px;
+    border: 2px solid;
+    display: inline-block;
+    /* display: block;
+    display: inline;
+    display: none;
+     */
+}
+
+.flex-container{
+    height: 500px;
+    width: 200%;
+    border: 2px solid;
+    display: flex;
+    flex-wrap: nowrap;
+
+    /* justify-content:center; */
+    justify-content:space-around;
+    /* justify-content:space-between;
+    justify-content:space-evenly; */
+    
+    align-items: center;
+    /* flex-direction: column; */
+    flex-direction: row-reverse;
+    /* column-gap: 20px;
+    row-gap: 20px; */
+    gap: 40px 30px;
+}
+
+.box1{
+    background-color: grey;
+    
+}
+
+.box2{
+    background-color:burlywood;
+}
+
+.box3{
+    background-color:yellowgreen;
+}
+
+.box4{
+    background-color:skyblue;
+}
+    </style>
+</head>
+<body>
+
+<!-- <div>inline level element and block ele</div>
+<div>inline level element and block ele</div>
+<div>inline level element and block ele</div>
+<div>inline level element and block ele</div> -->
+
+<br>
+<div class="flex-container">
+
+<div class="box1">box1</div>
+<div class="box2">box2</div>
+<div class="box3">box3</div>
+<div class="box4">box4</div>
+
+<div class="box1">box1</div>
+<div class="box2">box2</div>
+<div class="box3">box3</div>
+<div class="box4">box4</div>
+
+<div class="box1">box1</div>
+<div class="box2">box2</div>
+<div class="box3">box3</div>
+<div class="box4">box4</div>
+
+<div class="box1">box1</div>
+<div class="box2">box2</div>
+<div class="box3">box3</div>
+<div class="box4">box4</div>
+
+</div>
+</body>
+</html>

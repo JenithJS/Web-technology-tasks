@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:black;
+        }
+        fieldset{
+            background-color: white;
+        height: 350px;
+        width: 350px;
+        border-radius: 5%;
+        margin-top: 100px;
+        margin-left: 20px;
+        }
+        h1{
+            color: red;
+        }
+        h2{
+            color: white;
+        }
+        h3{
+            color: white;
+        }
+        #Z{
+            color: rgb(50, 4, 106);
+        }
+
+        #K{
+            height: 40px;
+            width: 40px;
+        }
+
+        #S{
+            background-color: rgb(52, 2, 52);
+            height: 600px;
+            width: 1000px;
+            border-radius: 2%;
+            justify-content:space-around ;
+            display: flex;
+            margin-top: 70px;
+            margin-left: 230px;
+        }
+
+        button{
+            border-radius: 15%;
+            color:black;
+            background-color: orange;
+            border: none;
+        }
+
+        #Hlo{
+            margin-top: 150px;
+            margin-left: -600px;
+        }
+
+        button:hover{
+            color: white;
+            background-color: blue;
+        }
+    .H{
+        cursor: pointer;
+    }
+
+    input[type="radio"]:checked+.H{
+        text-decoration: line-through;
+        color: rgb(96, 93, 93);
+    }
+    </style>
+</head>
+<body>
+    <div id="S">
+<form action="">
+    <fieldset>
+        <h2 id="Z">TO-DO List 📑</h2>
+
+        <label for="SS">Search :</label>
+        <input list="SS">
+        <datalist id="SS">
+            <optgroup>
+                <option value="Learn Javascript Projects  "></option>
+               <option value="Make a To Do List App  "></option>
+                  <option value="LHost it on Online Server   "></option>
+                     <option value="ink it to Your Resume  "></option>
+                        <option value="Get a Software Job   "></option>
+            </optgroup>
+        </datalist>
+        <button>ADD</button><br><br>
+<div id="KK">
+<input type="radio"  name="A"    id="L">
+<label for="L" class="H">Learn Javascript Projects    ❌</label><br><br>
+
+<input type="radio" name="A" id="B">
+<label for="B" class="H">Make a To Do List App      ❌</label><br><br>
+
+<input type="radio" name="A"  id="C" >
+<label for="C" class="H">Host it on Online Server       ❌</label><br><br>
+
+<input type="radio" name="A"  id="D" >
+<label for="D" class="H">Link it to Your Resume     ❌</label><br><br>
+
+<input type="radio" name="A"  id="D" >
+<label for="D" class="H">Get a Software Job       ❌</label><br><br>
+</div>
+    </fieldset>
+</form>
+<div></div>
+<div id="Hlo">
+<big>
+    <h2>BUILD <h1>TO-DO List </h1></h2>
+<h3>With Javascript</h3>
+</big>
+</div>
+</div>
+</body>
+</html>

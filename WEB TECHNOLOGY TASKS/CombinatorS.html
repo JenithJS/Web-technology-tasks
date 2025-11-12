@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="./stylecS.css">
+    <style>
+        div section{
+                    color: brown;
+                    background-color: aquamarine; /*Descendent Selector(space)  */
+                    }
+
+        div > section{
+                    color: brown;
+                    background-color: aquamarine; /*Direct child(>)  */
+                    }
+
+
+        section + article{
+                    color: brown;
+                    background-color: aquamarine; /*Adjacent Sibling(+)  */
+                    }
+
+
+        h1 ~ h6{
+                    color: brown;
+                    background-color: aquamarine; /*General Sibling(~)  */
+                    }
+    </style>
+</head>
+<body>
+    <div>
+        <section>
+            <h1 class="demo" id="demo">hello h1 tag</h1>
+            <h2>hello h1 tag</h2>
+            <h6>hello h6 tag</h6>
+        </section>
+
+        <article>
+            <h3>hello h1 tag</h3>
+            <h4>hello h1 tag</h4>
+        </article>
+    </div>
+</body>
+</html>

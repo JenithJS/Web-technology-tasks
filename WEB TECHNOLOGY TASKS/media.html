@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+
+            background-color:black;
+            h1{
+                font-size: 100px;
+            }
+        }
+        /* @media  Screen and (orientation:landscape) {
+            body{
+                background-color: greenyellow;
+            }
+            
+        } */
+
+          @media  Screen and (min-width:0px) and (max-width:200px) {
+            body{
+                background-color: red;
+                h1{
+                 font-size: 10px;
+            }
+            h1::before{
+                content: "Mobile view";
+            }
+        }
+        }
+
+         @media  Screen and (min-width:200px) and (max-width:650px) {
+            body{
+                background-color: greenyellow;
+                h1{
+                 font-size: 20px;
+            }
+            h1::before{
+                content: "Tab view";
+            }
+        }
+        }
+
+        @media  Screen and (min-width:650px) and (max-width:1200px) {
+            body{
+                background-color: blue;
+                h1{
+                 font-size: 80px;
+                    }
+                    h1::before{
+                content: "Ipad view";
+            }
+            }
+        }
+
+         @media  Screen and (min-width:1200px) and (max-width:1496px) {
+            body{
+                background-color: hotpink;
+                h1{
+                     font-size: 100px;
+                }
+                h1::before{
+                content: "Desktop view";
+            }
+                
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1></h1>
+    
+</body>
+</html>

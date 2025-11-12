@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.GridContainer{
+    border: 2px solid;
+    height:650px ;
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px 100px 100px;
+    grid-template-rows:  80px 80px 80px 80px 80px 80px;
+    justify-content: center;
+    align-content: center;
+}
+.GridContainer-1{
+    /* height: 100px;
+    width: 100px; */
+     /* border: 2px solid; */
+     grid-area: 1/1/3/4;
+     background-color: aqua;
+}
+.GridContainer-2{
+    /* height: 100px;
+    width: 100px; */
+     /* border: 2px solid; */
+     grid-area: 1/4/3/7;
+     background-color: red;
+    
+}
+.GridContainer-3{
+    /* height: 100px;
+    width: 100px; */
+     /* border: 2px solid; */
+     grid-area: 3/1/5/7;
+     background-color: green;
+     z-index: -2;
+}
+.GridContainer-4{
+    /* height: 100px;
+    width: 100px; */
+     /* border: 2px solid; */
+     grid-area: 5/1/7/4;
+     background-color: purple;
+}
+.GridContainer-5{
+    /* height: 100px;
+    width: 100px; */
+     /* border: 2px solid; */
+      grid-area: 5/4/7/7;
+      background-color: yellowgreen;
+}
+.box{
+    border: 2px solid;
+    display: grid;
+}
+    </style>
+</head>
+<body>
+    
+<h1>Grid Properties </h1>
+<div class="GridContainer">
+    <div class="GridContainer-1 box">Box1</div>
+    <div class="GridContainer-2 box">Box2</div>
+    <div class="GridContainer-3 box">Box3</div>
+    <div class="GridContainer-4 box">Box4</div>
+    <div class="GridContainer-5 box">Box5</div>
+    <div class="GridContainer-6 box">Box6</div>
+
+</div>
+
+</body>
+</html>

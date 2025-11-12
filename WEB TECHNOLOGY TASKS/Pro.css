@@ -1,0 +1,54 @@
+#navbar{
+    background-color:white;
+    border: 2px solid;
+    height: 120px;
+    width: 2000px;
+    border-radius: 8px;
+    margin-left: 10px;
+    display: flex;
+}  
+body{
+    margin: 20px 30px;
+    background-color: rgba(218, 129, 35, 0.667);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: hidden;
+    
+}
+
+#imgdiv{
+    height: 1px;
+    width: 120px;
+    border-radius: 8px;
+}
+
+#inp{
+    background-color: rgb(220, 219, 217);
+    border-radius: 3px;
+    height: 50px;
+    width: 250px;
+    margin-top: 30px;
+    margin-left: 20px;
+
+}
+#navdiv1{
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;
+    font-size: 40px;
+    margin-left: 20px;
+}
+
+#A{
+   border-bottom: 2px white solid;
+    height: 600px;
+    width:90vw;
+    background-image: url("../images/10.webp");
+     background-repeat: no-repeat;
+    background-size:cover;
+    display: flex;
+    justify-content: first baseline;
+    align-items: center;
+    flex-direction: column;
+}
